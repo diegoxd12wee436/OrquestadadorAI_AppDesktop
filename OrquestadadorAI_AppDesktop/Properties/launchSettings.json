@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "OrquestadadorAI_AppDesktop (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "OrquestadadorAI_AppDesktop (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
