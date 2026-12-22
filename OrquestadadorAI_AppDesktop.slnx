@@ -4,7 +4,11 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="OrquestadadorAI_AppDesktop/OrquestadadorAI_AppDesktop.csproj">
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="59e03eb6-f2a3-4fd9-bb84-4ff5194d6798" />
+  <Project Path="OrquestadadorAI_AppDesktop.Application/OrquestadadorAI_AppDesktop.Application.csproj" Id="642e0348-e035-4a29-a2b6-637350a3370b" />
+  <Project Path="OrquestadadorAI_AppDesktop.Domain/OrquestadadorAI_AppDesktop.Domain.csproj" Id="a00b8bca-6648-4ad3-aaed-40d378ae26b2" />
+  <Project Path="OrquestadadorAI_AppDesktop.Infrastructure/OrquestadadorAI_AppDesktop.Infrastructure.csproj" Id="e5a3f68b-d6af-4185-bed8-6dc17bd592e7" />
+  <Project Path="OrquestadadorAI_AppDesktop/OrquestadadorAI_AppDesktop.UI.csproj">
     <Platform Solution="*|ARM64" Project="ARM64" />
     <Platform Solution="*|x64" Project="x64" />
     <Platform Solution="*|x86" Project="x86" />
