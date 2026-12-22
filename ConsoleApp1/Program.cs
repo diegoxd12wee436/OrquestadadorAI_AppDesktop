@@ -1,6 +1,7 @@
 ﻿using System.Net;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
+using System.Text.Json;
 
 var client = new HttpClient();
 
@@ -33,4 +34,13 @@ var payload = new
 
 using var response = await client.PostAsJsonAsync("https://api.groq.com/openai/v1/chat/completions", payload);
 
-Console.WriteLine(await response.Content.ReadAsStringAsync());
+
+var r = await response.Content.ReadAsStringAsync();
+Console.WriteLine(r);
+
+//ahora la misma respueta 
+using JsonDocument doc = JsonDocument.Parse(r);
+JsonElement e = doc.RootElement;
+
+string? men = e.GetProperty("choices")[0].GetProperty("message").GetProperty("content").GetString();
+Console.WriteLine(men);
