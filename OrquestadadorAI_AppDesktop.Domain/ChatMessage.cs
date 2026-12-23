@@ -4,5 +4,5 @@ using System.Text;
 
 namespace OrquestadadorAI_AppDesktop.Domain
 {
-    public record ChatMessage(string rol, string message);
+    public record ChatMessage(string role, string content);
 }
